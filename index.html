@@ -1,0 +1,14 @@
+<button onclick="sendToAgent()">Générer en React</button>
+
+<script>
+  function sendToAgent() {
+    // Communique avec l'architecture que je viens de créer :
+    window.parent.postMessage(
+      {
+        type: "INJECT_CHAT",
+        payload: "Dis-moi bonjour cher agent !",
+      },
+      "*",
+    );
+  }
+</script>
